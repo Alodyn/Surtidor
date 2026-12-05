@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T05:49:58+00:00",
- "napPublicationTime": "2026-12-03T10:16:43.984+01:00",
+ "generated": "2026-12-05T14:07:26+00:00",
+ "napPublicationTime": "2026-12-05T10:16:37.186+01:00",
  "tile": 0.5,
  "tiles": [
   "27.5_-15.5",
@@ -276,8 +276,8 @@
   "43_-9",
   "43_-9.5"
  ],
- "sites": 12203,
- "points": 36482,
+ "sites": 12204,
+ "points": 36490,
  "superchargers": 103,
  "superchargersMatched": 77,
  "sources": [
