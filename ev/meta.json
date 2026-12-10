@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T18:45:36+00:00",
+ "generated": "2026-12-10T20:42:20+00:00",
  "napPublicationTime": "2026-12-09T10:16:39.864+01:00",
  "tile": 0.5,
  "tiles": [
@@ -276,9 +276,9 @@
   "43_-9",
   "43_-9.5"
  ],
- "sites": 12208,
- "points": 36508,
- "superchargers": 103,
+ "sites": 12209,
+ "points": 36516,
+ "superchargers": 104,
  "superchargersMatched": 77,
  "sources": [
   "https://nap.dgt.es/datex2/v3/miterd/EnergyInfrastructureTablePublication/electrolineras.xml",
